@@ -15,4 +15,26 @@ cp $REPO/PYBDY/* $YOUR_TIDES_DIR
 
 5. pyBDY can be run using the two .slurm files as required
 
+5. Might need to rename the forcing files that pyBDY created, so the notebook $REPO/PYBDY/_rename_bdy_files.ipynb_ might be useful to quickly rename them
+
+## 02 Run the experiment
+
+1. Create a new experiment directory and copy over the namelist_cfg
+```
+cp -r $CDIR/EXP_unforced $CDIR/EXP_tides
+cp $REPO/NAMELISTS/TIDE_ONLY/namelist_cfg $CDIR/EXP_tides/.
+```
+
+2. Move the boundary forcing into the correct directory
+```
+mkdir $CDIR/INPUTS
+mkdir $CDIR/INPUTS/TIDES
+mv <forcing_files> $CDIR/INPUTS/TIDES/.
+ln -s $CDIR/INPUTS/TIDES $CDIR/EXP_tides/TIDES
+```
+
+3. run it
+
+
+
 
