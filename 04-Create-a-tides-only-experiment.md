@@ -1,4 +1,4 @@
-## 01 Generate the tide harmonics for NEMO
+## Generate the tide harmonics for NEMO
 
 1. Install pyBDY. First go to https://github.com/NOC-MSM/pyBDY and follow the instructions to install pyBDY (see:
  https://github.com/JMMP-Group/SEVERN-SWOT/wiki/04.-Make-tidal-boundary-conditions for alternative detailed instructions). Note, as of writing, the latest Master branch should work fine using vertical interpolation because it has been merged with the [127_interpolation_error_in_TandS] branch fix.
@@ -17,7 +17,7 @@ cp $REPO/PYBDY/* $YOUR_TIDES_DIR
 
 5. Might need to rename the forcing files that pyBDY created, so the notebook $REPO/PYBDY/_rename_bdy_files.ipynb_ might be useful to quickly rename them
 
-## 02 Run the experiment
+## Run the experiment
 
 1. Create a new experiment directory and copy over the namelist_cfg
 ```
